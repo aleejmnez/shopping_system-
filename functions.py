@@ -29,7 +29,7 @@ def shopping_sytems ():
             while validate:
                 answer = input("Do you want to add another product? (yes or no): ").lower().strip()
                 if answer not in ["yes", "no"]:
-                    print("Invalid input. Please enter 'yes' or 'no'.")
+                    print("Invalid option. Please enter 'yes' or 'no'.")
                 else:
                     validate = False
             
@@ -40,23 +40,26 @@ def shopping_sytems ():
                 print("Plese write yes or no in minnuscules to continue")
                 continue_program = False
 
+                print
                 print("\nPurchase history:")
+                print("-------------------")
 
                 total_sum = 0
 
                 for purchase in history:
-                    print("Product:", purchase["product"])
-                    print("Quantity:", purchase["quantity"])
-                    print("Price:", purchase["price"])
-                    print("Total:", purchase["total"])
+                    print("- Product:", purchase["product"])
+                    print("- Quantity:", purchase["quantity"])
+                    print("- Price:", purchase["price"])
+                    print("- Total:", purchase["total"])
                     print("------------------")
+                    print("Thank you for your use of the shopping system, have a nice day!   ")
 
                     total_sum += purchase["total"]
 
                 print("Total of all purchases:", total_sum)
 
         except ValueError:
-             print("Invalid input. Please enter a valid number for quantity and price.")
+             print("Invalid option. Please enter a valid number for quantity and price.")
              
     
     
