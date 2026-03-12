@@ -127,3 +127,6 @@ Total of all purchases: 17.9
 
 **Author**: aleejmnez  
 **Last Update**: March 2026
+
+
+![flowchart](images/Diagrama_sin_título.drawio.png)

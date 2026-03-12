@@ -1,3 +1,23 @@
+def pedir_numero_positivo(mensaje):
+    valido = True
+    while valido:
+        numero = int(input(mensaje))
+        if numero > 0:
+            valido = False
+        else:
+            print("Error: no se permiten números negativos. Intenta otra vez.")
+    return numero
+
+def validar_empty_string(mensaje):
+    valido = True
+    while valido:
+        string = input(mensaje).strip()
+        if string:
+            valido = False
+        else:
+            print("Error: no se permiten cadenas vacías. Intenta otra vez.")
+    return string
+
 def shopping_sytems ():
     print("-------------------------------")
     print("Welcome to the shopping system!")
@@ -11,9 +31,9 @@ def shopping_sytems ():
          
         try:
 
-            product = input("Product: ")
-            quantity = int(input("Quantity: "))
-            price = float(input("Price: "))
+            product = validar_empty_string("Product: ")
+            quantity = pedir_numero_positivo("Quantity: ")
+            price = pedir_numero_positivo("Price: ")
 
             total = quantity * price
 
@@ -65,5 +85,7 @@ def shopping_sytems ():
     
     
 shopping_sytems ()
+
+
 
     
